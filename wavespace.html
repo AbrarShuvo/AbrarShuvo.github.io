@@ -5,22 +5,23 @@
 <meta charset="utf-8">
 <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wavespace — Abrar Zamil, Python developer</title>
-<meta name="description" content="Case study: three workflows that move leads into the CRM, post invoices to Slack and send the daily report — 265 runs this week.">
+<title>Wavespace: workflow automation for agencies — Abrar Zamil</title>
+<meta name="description" content="Workflow automation for agencies: three workflows move leads into the CRM, post invoices to Slack and send the daily report. 265 runs this week.">
 <meta name="author" content="Abrar Zamil">
 <meta name="theme-color" content="#FDFDFC">
 <link rel="canonical" href="https://abrarshuvo.github.io/wavespace.html">
 <meta property="og:type" content="website">
+<meta property="article:author" content="Abrar Zamil">
 <meta property="og:site_name" content="Abrar Zamil">
-<meta property="og:title" content="Wavespace — Abrar Zamil, Python developer">
-<meta property="og:description" content="Case study: three workflows that move leads into the CRM, post invoices to Slack and send the daily report — 265 runs this week.">
+<meta property="og:title" content="Wavespace: workflow automation for agencies — Abrar Zamil">
+<meta property="og:description" content="Workflow automation for agencies: three workflows move leads into the CRM, post invoices to Slack and send the daily report. 265 runs this week.">
 <meta property="og:url" content="https://abrarshuvo.github.io/wavespace.html">
 <meta property="og:image" content="https://abrarshuvo.github.io/images/wavespace-hero.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="896">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Wavespace — Abrar Zamil, Python developer">
-<meta name="twitter:description" content="Case study: three workflows that move leads into the CRM, post invoices to Slack and send the daily report — 265 runs this week.">
+<meta name="twitter:title" content="Wavespace: workflow automation for agencies — Abrar Zamil">
+<meta name="twitter:description" content="Workflow automation for agencies: three workflows move leads into the CRM, post invoices to Slack and send the daily report. 265 runs this week.">
 <meta name="twitter:image" content="https://abrarshuvo.github.io/images/wavespace-hero.jpg">
 <link rel="icon" href="images/favicon.svg">
 <link rel="stylesheet" href="styles.css?v=11b686">
@@ -32,6 +33,9 @@
   gtag('js', new Date());
 
   gtag('config', 'G-1B7HJ4LH7T');
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Wavespace: workflow automation for agencies","author":{"@type":"Person","name":"Abrar Zamil"},"mainEntityOfPage":"https://abrarshuvo.github.io/wavespace.html","image":"https://abrarshuvo.github.io/images/wavespace-hero.jpg"}
 </script>
 </head>
 <body>
@@ -67,10 +71,11 @@
 <span class="pill pill-blue">Workflow automation</span>
 <h1 class="h1">Wavespace</h1>
 <div class="tags"><span class="tag">Workflow automation</span><span class="tag">Google Sheets</span><span class="tag">Slack</span><span class="tag">CRM</span></div>
-<p class="lead" style="max-width: 720px">Three workflows connect the form, the CRM and Slack — new leads land, invoices post, reports send, without anyone copying and pasting.</p>
+<p class="lead" style="max-width: 720px">Workflow automation for agencies, built as three workflows that connect the form, the CRM and Slack — new leads land, invoices post, reports send, without anyone copying and pasting.</p>
 <p class="body" style="max-width: 720px"><b>Who this is for:</b> a team that still moves leads, invoices and reports between tools by hand.</p>
 <div class="btns"><a class="btn btn-dark" href="contact.html">Let&#39;s talk <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a class="btn btn-glass" href="projects.html">All work</a></div>
 <div class="meta glass" style="margin-top: 8px"><div><span>My role</span><b>Built it end to end</b></div><div><span>Workflows</span><b>3 — leads, invoices, reports</b></div><div><span>Runs</span><b>265 this week</b></div><div><span>Status</span><b><span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #1F9D63"></span>Live</span></b></div></div>
+<p class="small" style="margin-top: 14px">On this page: <a href="#problem">The problem</a> &middot; <a href="#how">How it works</a> &middot; <a href="#decisions">Decisions</a> &middot; <a href="#result">The result</a> &middot; <a href="#faq">Questions</a></p>
 </section>
 
 <section class="case-visual g-blue pop" style="animation-delay: .1s">
@@ -83,7 +88,7 @@
 <div style="position: relative; width: 100%; max-width: 1080px; margin: 0 auto"><div class="browser win"><div class="browser-bar"><i></i><i></i><i></i><span>wavespace — automation dashboard</span></div><img src="images/wavespace-hero.jpg" alt="The Wavespace dashboard: three workflows, recent runs, how each one works, and the connected apps" width="1280" height="896" loading="eager" decoding="async"></div></div>
 </section>
 
-<section class="sec split rv">
+<section class="sec split rv" id="problem">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <span class="eyebrow">The problem</span>
 <h2 class="h2 wr">The same information, copied between three tools by hand.</h2>
@@ -120,7 +125,7 @@
 <div class="glass card pad rv" style="margin-top: 20px"><div class="flow"><span class="flow-step frost">Trigger</span><span class="flow-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A5CE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="flow-step" style="background: #5B29FE; color: #fff; box-shadow: 0 12px 26px rgba(59,91,234,.28)">Filter</span><span class="flow-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A5CE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="flow-step frost">Create contact</span><span class="flow-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A5CE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="flow-step" style="background: linear-gradient(140deg, #FFE27A, #FFA45C); box-shadow: 0 12px 26px rgba(255,150,60,.28)">Post to Slack</span></div></div>
 </section>
 
-<section class="sec split rv">
+<section class="sec split rv" id="decisions">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <span class="eyebrow">Decisions I made</span>
 <h2 class="h2">Set up so nothing is missed</h2>
@@ -137,7 +142,7 @@
 </div></div>
 </section>
 
-<section class="sec rv">
+<section class="sec rv" id="result">
 <div class="panel g-blue" style="padding: clamp(28px, 5vw, 64px); background: #5B29FE; color: #fff; display: flex; flex-direction: column; gap: 32px; border-radius: 36px; box-shadow: 0 30px 80px rgba(60,50,170,.24)">
 <span aria-hidden="true" class="orb bob" style="position: absolute; right: 5%; top: 10%; width: 64px; height: 64px; background-color: rgba(255,255,255,.2); animation-delay: 0s"></span>
 <span aria-hidden="true" class="orb bob" style="position: absolute; right: 16%; bottom: 10%; width: 30px; height: 30px; background-color: rgba(255,255,255,.22); animation-delay: -2.4s"></span>
@@ -189,6 +194,27 @@
 </div>
 </div>
 </div>
+</section>
+
+<section class="sec rv" id="faq">
+<div class="sec-head rv"><div><span class="eyebrow">Questions</span><h2 class="h2">Workflow automation for agencies — questions</h2></div></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">What is workflow automation for agencies?</h3>
+<p class="small" style="font-size: 15px">It is turning repeated operational steps — leads, invoices, reports — into workflows that move information between tools without anyone copying and pasting. Wavespace does it with three workflows connecting the form, the CRM and Slack.</p>
+</div><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">What does Wavespace automate?</h3>
+<p class="small" style="font-size: 15px">Three workflows: new leads go from the form into the CRM and Slack, invoices post to Slack, and the daily report sends — all without copying and pasting between tools.</p>
+</div><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">How many runs does Wavespace handle?</h3>
+<p class="small" style="font-size: 15px">265 runs this week across the three workflows: 128 + 96 + 41.</p>
+</div><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">What happens to a lead with no email?</h3>
+<p class="small" style="font-size: 15px">The filter checks the email first, and a row without one is skipped before it ever becomes a contact — bad rows never become contacts.</p>
+</div><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">How do I know if a workflow has paused?</h3>
+<p class="small" style="font-size: 15px">Every run is logged with its status, time and duration, so a pause is seen, not discovered a week later. The recent-runs screen shows it the same way.</p>
+</div></div>
+<p class="small" style="margin-top: 18px">Keep reading: <a href="workflow-automation.html">Workflow automation</a> &middot; <a href="lead-tracker.html">Lead Tracker</a> &middot; <a href="loom-to-tasks.html">Loom to Tasks</a></p>
 </section>
 
 <section class="sec rv">

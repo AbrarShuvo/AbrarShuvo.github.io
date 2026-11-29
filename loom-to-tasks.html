@@ -5,22 +5,35 @@
 <meta charset="utf-8">
 <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Loom to Tasks — Abrar Zamil, Python developer</title>
-<meta name="description" content="Case study: a Python tool that turns meeting transcripts into tasks, owners, deadlines and decisions.">
+<title>Automate Loom meeting notes to tasks | Abrar Zamil</title>
+<meta name="description" content="Automate Loom meeting notes to tasks with a Python tool: a Loom transcript becomes tasks with owners, deadlines and decisions. 67/67 checks passed.">
 <meta name="author" content="Abrar Zamil">
 <meta name="theme-color" content="#FDFDFC">
 <link rel="canonical" href="https://abrarshuvo.github.io/loom-to-tasks.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Abrar Zamil">
-<meta property="og:title" content="Loom to Tasks — Abrar Zamil, Python developer">
-<meta property="og:description" content="Case study: a Python tool that turns meeting transcripts into tasks, owners, deadlines and decisions.">
+<meta property="og:title" content="Automate Loom meeting notes to tasks | Abrar Zamil">
+<meta property="og:description" content="Automate Loom meeting notes to tasks with a Python tool: a Loom transcript becomes tasks with owners, deadlines and decisions. 67/67 checks passed.">
 <meta property="og:url" content="https://abrarshuvo.github.io/loom-to-tasks.html">
 <meta property="og:image" content="https://abrarshuvo.github.io/images/og-cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"Automate Loom meeting notes to tasks","author":{"@type":"Person","name":"Abrar Zamil"},"mainEntityOfPage":"https://abrarshuvo.github.io/loom-to-tasks.html","image":"https://abrarshuvo.github.io/images/og-cover.png"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does it work from a Loom recording?","acceptedAnswer":{"@type":"Answer","text":"Yes. It starts from the transcript of a Loom recording and turns it into a checked list of tasks, owners, deadlines and decisions."}},
+{"@type":"Question","name":"What does each task include?","acceptedAnswer":{"@type":"Answer","text":"Every task comes back with an owner, a deadline and a priority, plus the blockers from the same meeting, always in one fixed format, so the list can go straight into a task tool."}},
+{"@type":"Question","name":"What happens when a task has no owner or deadline?","acceptedAnswer":{"@type":"Answer","text":"The tool writes \u201cunknown\u201d instead of making something up."}},
+{"@type":"Question","name":"How accurate is it?","acceptedAnswer":{"@type":"Answer","text":"The correct answer for every test meeting was written before running the tool. Across four sample meetings, short, messy, long and written, it passed 67 out of 67 checks, finding every task, owner and deadline."}},
+{"@type":"Question","name":"What does the output look like on one meeting?","acceptedAnswer":{"@type":"Answer","text":"The write-up walks through a pricing-page meeting from the test set: 2 decisions and 3 tasks, pulled from one short update."}},
+{"@type":"Question","name":"Does a human still check the list?","acceptedAnswer":{"@type":"Answer","text":"Yes. A human still reads the list before it goes out. So far it has been tested on sample meetings with answers prepared in advance; real client meetings are the next step."}}
+]}
+]}
+</script>
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Loom to Tasks — Abrar Zamil, Python developer">
-<meta name="twitter:description" content="Case study: a Python tool that turns meeting transcripts into tasks, owners, deadlines and decisions.">
+<meta name="twitter:title" content="Automate Loom meeting notes to tasks | Abrar Zamil">
+<meta name="twitter:description" content="Automate Loom meeting notes to tasks with a Python tool: a Loom transcript becomes tasks with owners, deadlines and decisions. 67/67 checks passed.">
 <meta name="twitter:image" content="https://abrarshuvo.github.io/images/og-cover.png">
 <link rel="icon" href="images/favicon.svg">
 <link rel="stylesheet" href="styles.css?v=11b686">
@@ -67,7 +80,7 @@
 <span class="pill pill-blue">AI automation</span>
 <h1 class="h1">Loom to Tasks</h1>
 <div class="tags"><span class="tag">Python</span><span class="tag">Gemini API</span><span class="tag">Structured outputs</span><span class="tag">Automated tests</span></div>
-<p class="lead" style="max-width: 720px">A Python tool that reads a recorded meeting and turns it into a clear list of tasks, owners, deadlines and decisions, so nobody has to rewatch the call.</p>
+<p class="lead" style="max-width: 720px">Automate Loom meeting notes to tasks: a Python tool that reads a Loom recording transcript and turns it into a clear list of tasks, owners, deadlines and decisions, so nobody has to rewatch the call.</p>
 <p class="body" style="max-width: 720px"><b>Who this is for:</b> design agencies and teams that record client meetings and lose track of what was decided.</p>
 <div class="btns"><a class="btn btn-dark" href="https://github.com/AbrarShuvo" target="_blank" rel="noopener">View code on GitHub <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a><a class="btn btn-glass" href="contact.html?service=AI%20integrations">Start a similar project</a></div>
 <div class="meta glass" style="margin-top: 8px"><div><span>My role</span><b>Built it end to end</b></div><div><span>Built with</span><b>Python · Gemini API</b></div><div><span>Tested on</span><b>4 sample meetings</b></div><div><span>Status</span><b><span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #1F9D63"></span>Working prototype</span></b></div></div>
@@ -123,15 +136,15 @@
 <div class="grid g3 rv"><div class="glass card tile" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <span class="orb step-orb" style="width: 52px; height: 52px; background-color: rgba(76,111,255,.45); display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 21px">1</span>
 <h3 class="h3">Read the transcript</h3>
-<p class="small" style="font-size: 15px">The tool cleans up the transcript and splits it into who said what, and when.</p>
+<p class="small" style="font-size: 15px">The tool cleans up the transcript and splits it into who said what, and when. It starts from the transcript of a Loom recording &mdash; Loom gives you one.</p>
 </div><div class="glass card tile" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <span class="orb step-orb" style="width: 52px; height: 52px; background-color: rgba(142,123,255,.45); display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 21px">2</span>
 <h3 class="h3">Pull out the work</h3>
-<p class="small" style="font-size: 15px">AI picks out the tasks, owners, deadlines and decisions, and has to answer in one fixed format.</p>
+<p class="small" style="font-size: 15px">AI picks out the tasks, owners, deadlines and decisions, and has to answer in one fixed format. Each task comes back with an owner, a deadline and a priority, plus the blockers from the same meeting.</p>
 </div><div class="glass card tile" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <span class="orb step-orb" style="width: 52px; height: 52px; background-color: rgba(255,211,77,.7); display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 21px">3</span>
 <h3 class="h3">Check and save</h3>
-<p class="small" style="font-size: 15px">Every answer is checked against that format, asked again if it’s wrong, then saved as a task list other tools can read.</p>
+<p class="small" style="font-size: 15px">Every answer is checked against that format, asked again if it’s wrong, then saved as a task list other tools can read. If nobody said who owns a task or when it’s due, it writes &ldquo;unknown&rdquo; instead of making something up.</p>
 </div></div>
 <div class="glass card pad rv" style="margin-top: 20px"><div class="flow"><span class="flow-step frost">Transcript</span><span class="flow-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A5CE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="flow-step" style="background: #5B29FE; color: #fff; box-shadow: 0 12px 26px rgba(59,91,234,.28)">AI extraction</span><span class="flow-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A5CE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="flow-step frost">Format check</span><span class="flow-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A5CE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="flow-step" style="background: linear-gradient(140deg, #FFE27A, #FFA45C); box-shadow: 0 12px 26px rgba(255,150,60,.28)">Task list</span></div></div>
 </section>
@@ -197,6 +210,32 @@
 <button type="button" class="warp-arrow" data-warp-next aria-label="Next photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
 </div>
 </div>
+</div>
+</section>
+
+
+<section class="sec rv" id="faq">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 720px">
+<span class="eyebrow">Questions</span>
+<h2 class="h2">Questions about automating Loom meeting notes to tasks</h2>
+<h3 class="h3">Does it work from a Loom recording?</h3>
+<p class="body" style="font-size: 17px">Yes. It starts from the transcript of a Loom recording and turns it into a checked list of tasks, owners, deadlines and decisions.</p>
+<h3 class="h3">What does each task include?</h3>
+<p class="body" style="font-size: 17px">Every task comes back with an owner, a deadline and a priority, plus the blockers from the same meeting &mdash; always in one fixed format, so the list can go straight into a task tool.</p>
+<h3 class="h3">What happens when a task has no owner or deadline?</h3>
+<p class="body" style="font-size: 17px">The tool writes &ldquo;unknown&rdquo; instead of making something up.</p>
+<h3 class="h3">How accurate is it?</h3>
+<p class="body" style="font-size: 17px">I wrote the correct answer for every test meeting before running the tool. Across four sample meetings &mdash; short, messy, long and written &mdash; it passed 67 out of 67 checks, finding every task, owner and deadline.</p>
+<h3 class="h3">What does the output look like on one meeting?</h3>
+<p class="body" style="font-size: 17px">The write-up walks through a pricing-page meeting from the test set: 2 decisions and 3 tasks, pulled from one short update. <a href="how-i-turned-meeting-recordings-into-task-lists.html">Read how I built this</a>.</p>
+<h3 class="h3">Does a human still check the list?</h3>
+<p class="body" style="font-size: 17px">Yes. A human still reads the list before it goes out. So far it has been tested on sample meetings with answers prepared in advance; real client meetings are the next step.</p>
+</div>
+</section>
+
+<section class="sec rv">
+<div style="max-width: 720px">
+<p class="body" style="font-size: 17px">Keep reading: <a href="python-automation-for-agencies.html">Python automation for agencies</a> &middot; <a href="ai-integrations.html">AI integrations</a></p>
 </div>
 </section>
 

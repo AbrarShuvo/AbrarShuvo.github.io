@@ -5,22 +5,23 @@
 <meta charset="utf-8">
 <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RxGuard — Abrar Zamil, Python developer</title>
-<meta name="description" content="Case study: a HealthTech app that reads prescriptions and lab reports together to catch dangerous drug-lab conflicts before the first dose.">
+<title>RxGuard — AI prescription drug interaction checker</title>
+<meta name="description" content="RxGuard is an AI prescription drug interaction checker — it reads prescriptions and lab reports together to catch drug-lab conflicts before the first dose.">
 <meta name="author" content="Abrar Zamil">
 <meta name="theme-color" content="#FDFDFC">
 <link rel="canonical" href="https://abrarshuvo.github.io/rxguard.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Abrar Zamil">
-<meta property="og:title" content="RxGuard — Abrar Zamil, Python developer">
-<meta property="og:description" content="Case study: a HealthTech app that reads prescriptions and lab reports together to catch dangerous drug-lab conflicts before the first dose.">
+<meta property="og:title" content="RxGuard — AI prescription drug interaction checker">
+<meta property="og:description" content="RxGuard is an AI prescription drug interaction checker — it reads prescriptions and lab reports together to catch drug-lab conflicts before the first dose.">
 <meta property="og:url" content="https://abrarshuvo.github.io/rxguard.html">
 <meta property="og:image" content="https://abrarshuvo.github.io/images/rxguard-hero.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="RxGuard — Abrar Zamil, Python developer">
-<meta name="twitter:description" content="Case study: a HealthTech app that reads prescriptions and lab reports together to catch dangerous drug-lab conflicts before the first dose.">
+<meta name="twitter:title" content="RxGuard — AI prescription drug interaction checker">
+<meta name="twitter:description" content="RxGuard is an AI prescription drug interaction checker — it reads prescriptions and lab reports together to catch drug-lab conflicts before the first dose.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://abrarshuvo.github.io/rxguard.html","url":"https://abrarshuvo.github.io/rxguard.html","name":"RxGuard — AI prescription drug interaction checker","description":"RxGuard is an AI prescription drug interaction checker — it reads prescriptions and lab reports together to catch drug-lab conflicts before the first dose.","author":{"@type":"Person","name":"Abrar Zamil"},"isPartOf":{"@type":"WebSite","name":"Abrar Zamil","url":"https://abrarshuvo.github.io/"}},{"@type":"SoftwareApplication","name":"RxGuard","applicationCategory":"HealthApplication","operatingSystem":"Web","description":"A HealthTech app that decodes handwritten prescriptions and lab reports, reads them together, and catches drug-lab conflicts before the first dose is taken.","author":{"@type":"Person","name":"Abrar Zamil"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does RxGuard check?","acceptedAnswer":{"@type":"Answer","text":"RxGuard reads your prescription and your lab report together and checks every medicine against every lab result — a drug-lab check, not just a drug-drug list. In the demo case that caught Ibuprofen prescribed with weak kidneys."}},{"@type":"Question","name":"What did RxGuard catch in the demo case?","acceptedAnswer":{"@type":"Answer","text":"One critical alert — Ibuprofen with weak kidneys (Creatinine 1.8, eGFR 52) — with the verdict STOP, do not take it until speaking with a doctor. Plus one warning for Metformin 500mg with low eGFR, and 4 abnormal lab results out of 5 read."}},{"@type":"Question","name":"Can RxGuard read handwritten prescriptions?","acceptedAnswer":{"@type":"Answer","text":"Yes. A photo, scan or PDF of the prescription and the lab report is enough, and handwriting is fine. In the demo case it read 3 medications from handwriting."}},{"@type":"Question","name":"Does RxGuard store my prescription or lab report?","acceptedAnswer":{"@type":"Answer","text":"No. RxGuard is fully stateless with no database — the documents are checked and nothing is kept, and no login is needed."}},{"@type":"Question","name":"Is RxGuard a doctor or medical advice?","acceptedAnswer":{"@type":"Answer","text":"No. RxGuard gives a plain-words verdict — what to take, what to hold, and what to ask your doctor about. In the demo case it said to hold Ibuprofen and ask the doctor about a kidney-safe alternative."}}]}]}</script>
 <meta name="twitter:image" content="https://abrarshuvo.github.io/images/rxguard-hero.jpg">
 <link rel="icon" href="images/favicon.svg">
 <link rel="stylesheet" href="styles.css?v=11b686">
@@ -67,7 +68,7 @@
 <span class="pill pill-green">HealthTech · Hackathon</span>
 <h1 class="h1">RxGuard</h1>
 <div class="tags"><span class="tag">TypeScript</span><span class="tag">Next.js 16</span><span class="tag">Tailwind 4</span><span class="tag">Multimodal AI</span></div>
-<p class="lead" style="max-width: 720px">A HealthTech app that decodes handwritten prescriptions and lab reports, reads them together, and catches drug-lab conflicts — before the first dose is taken.</p>
+<p class="lead" style="max-width: 720px">RxGuard is an AI prescription drug interaction checker that decodes handwritten prescriptions and lab reports, reads them together, and catches drug-lab conflicts — before the first dose is taken.</p>
 <p class="body" style="max-width: 720px"><b>Who this is for:</b> anyone who takes several medicines and wants a plain-words answer to one question: do my prescription and my lab results agree?</p>
 <div class="btns"><a class="btn btn-dark" href="https://rxguard-9lj1.vercel.app/" target="_blank" rel="noopener">Live demo <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a><a class="btn btn-glass" href="https://github.com/AbrarShuvo/rxguard-hackathon-2" target="_blank" rel="noopener">View code</a></div>
 <div class="meta glass" style="margin-top: 8px"><div><span>My role</span><b>Designed and built it</b></div><div><span>Built with</span><b>TypeScript · Next.js 16</b></div><div><span>Built for</span><b>CODEFESTTHON 2026</b></div><div><span>Status</span><b><span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #1F9D63"></span>Live demo</span></b></div></div>
@@ -200,6 +201,27 @@
 </div>
 </div>
 </div>
+</section>
+
+<section class="sec" id="faq">
+<div class="sec-head rv"><div><span class="eyebrow">FAQ</span><h2 class="h2">Questions about drug interactions</h2></div></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">What does RxGuard check?</h3>
+<p class="small" style="font-size: 15px">RxGuard reads your prescription and your lab report together and checks every medicine against every lab result — a drug-lab check, not just a drug-drug list. In the demo case that caught Ibuprofen prescribed with weak kidneys.</p>
+</div><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">What did RxGuard catch in the demo case?</h3>
+<p class="small" style="font-size: 15px">One critical alert — Ibuprofen with weak kidneys (Creatinine 1.8, eGFR 52) — with the verdict STOP, do not take it until speaking with a doctor. Plus one warning for Metformin 500mg with low eGFR, and 4 abnormal lab results out of 5 read.</p>
+</div><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">Can RxGuard read handwritten prescriptions?</h3>
+<p class="small" style="font-size: 15px">Yes. A photo, scan or PDF of the prescription and the lab report is enough, and handwriting is fine. In the demo case it read 3 medications from handwriting.</p>
+</div><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">Does RxGuard store my prescription or lab report?</h3>
+<p class="small" style="font-size: 15px">No. RxGuard is fully stateless with no database — the documents are checked and nothing is kept, and no login is needed.</p>
+</div><div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">Is RxGuard a doctor or medical advice?</h3>
+<p class="small" style="font-size: 15px">No. RxGuard gives a plain-words verdict — what to take, what to hold, and what to ask your doctor about. In the demo case it said to hold Ibuprofen and ask the doctor about a kidney-safe alternative.</p>
+</div></div>
+<p class="small" style="margin-top: 20px; font-size: 15px">Keep reading: <a href="ai-integrations.html">AI integrations</a> &middot; <a href="lead-tracker.html">Lead Tracker</a> &middot; <a href="loom-to-tasks.html">Loom to Tasks</a></p>
 </section>
 
 <section class="sec rv">

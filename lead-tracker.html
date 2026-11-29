@@ -5,23 +5,26 @@
 <meta charset="utf-8">
 <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lead Tracker — Abrar Zamil, Python developer</title>
-<meta name="description" content="Case study: an email-to-Excel automation that files new leads and keeps a weekly dashboard up to date.">
+<title>Python Lead Tracker for Small Business — Abrar Zamil</title>
+<meta name="description" content="Python lead tracker for small business: files enquiry emails into one Excel tracker and refreshes a weekly dashboard. 156 checks passed, 0 typed by hand.">
 <meta name="author" content="Abrar Zamil">
 <meta name="theme-color" content="#FDFDFC">
 <link rel="canonical" href="https://abrarshuvo.github.io/lead-tracker.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Abrar Zamil">
-<meta property="og:title" content="Lead Tracker — Abrar Zamil, Python developer">
-<meta property="og:description" content="Case study: an email-to-Excel automation that files new leads and keeps a weekly dashboard up to date.">
+<meta property="og:title" content="Python Lead Tracker for Small Business — Abrar Zamil">
+<meta property="og:description" content="Python lead tracker for small business: files enquiry emails into one Excel tracker and refreshes a weekly dashboard. 156 checks passed, 0 typed by hand.">
 <meta property="og:url" content="https://abrarshuvo.github.io/lead-tracker.html">
 <meta property="og:image" content="https://abrarshuvo.github.io/images/og-cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lead Tracker — Abrar Zamil, Python developer">
-<meta name="twitter:description" content="Case study: an email-to-Excel automation that files new leads and keeps a weekly dashboard up to date.">
+<meta name="twitter:title" content="Python Lead Tracker for Small Business — Abrar Zamil">
+<meta name="twitter:description" content="Python lead tracker for small business: files enquiry emails into one Excel tracker and refreshes a weekly dashboard. 156 checks passed, 0 typed by hand.">
 <meta name="twitter:image" content="https://abrarshuvo.github.io/images/og-cover.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lead Tracker", "applicationCategory": "BusinessApplication", "author": {"@type": "Person", "name": "Abrar Zamil"}, "url": "https://abrarshuvo.github.io/lead-tracker.html", "description": "A Python lead tracker for small business: reads enquiry emails, files them into one Excel tracker and refreshes a weekly dashboard."}
+</script>
 <link rel="icon" href="images/favicon.svg">
 <link rel="stylesheet" href="styles.css?v=11b686">
 <!-- Google tag (gtag.js) -->
@@ -65,10 +68,11 @@
 <section class="case-head pop">
 <a class="back" href="projects.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>All work</a>
 <span class="pill pill-yellow">Data pipeline</span>
-<h1 class="h1">Lead Tracker</h1>
+<h1 class="h1">Python lead tracker for small business</h1>
 <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">Excel</span><span class="tag">Automated tests</span></div>
-<p class="lead" style="max-width: 720px">An automation that collects new enquiries from the inbox, files them into one Excel tracker and keeps a weekly dashboard up to date, so no lead is typed in by hand or forgotten.</p>
+<p class="lead" style="max-width: 720px">A Python lead tracker for small business: it collects new enquiries from the inbox, files them into one Excel tracker and keeps a weekly dashboard up to date, so no lead is typed in by hand or forgotten.</p>
 <p class="body" style="max-width: 720px"><b>Who this is for:</b> small businesses whose enquiries arrive by email and get filed by hand.</p>
+<p class="small" style="margin-top: 18px">On this page: <a href="#problem">The problem</a> &middot; <a href="#how">How it works</a> &middot; <a href="#decisions">Decisions</a> &middot; <a href="#result">The result</a> &middot; <a href="#screens">Screens</a> &middot; <a href="#faq">Questions</a></p>
 <div class="btns"><a class="btn btn-dark" href="#how">See how it works <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a><a class="btn btn-glass" href="contact.html?service=Workflow%20automation">Start a similar project</a></div>
 <div class="meta glass" style="margin-top: 8px"><div><span>My role</span><b>Built it end to end</b></div><div><span>Built with</span><b>Python · pandas · Excel</b></div><div><span>Checked by</span><b>156 automated tests</b></div><div><span>Status</span><b><span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #1F9D63"></span>Working build</span></b></div></div>
 </section>
@@ -99,7 +103,7 @@
 </div></div>
 </section>
 
-<section class="sec split rv">
+<section class="sec split rv" id="problem">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <span class="eyebrow">The problem</span>
 <h2 class="h2 wr">New business arrived faster than anyone could file it.</h2>
@@ -132,7 +136,7 @@
 <div class="glass card pad rv" style="margin-top: 20px"><div class="flow"><span class="flow-step frost">Inbox</span><span class="flow-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A5CE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="flow-step" style="background: #5B29FE; color: #fff; box-shadow: 0 12px 26px rgba(59,91,234,.28)">Clean with pandas</span><span class="flow-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A5CE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="flow-step frost">Excel tracker</span><span class="flow-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A5CE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="flow-step" style="background: linear-gradient(140deg, #FFE27A, #FFA45C); box-shadow: 0 12px 26px rgba(255,150,60,.28)">Dashboard</span></div></div>
 </section>
 
-<section class="sec split rv">
+<section class="sec split rv" id="decisions">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <span class="eyebrow">Decisions I made</span>
 <h2 class="h2">Built to be relied on</h2>
@@ -149,7 +153,7 @@
 </div></div>
 </section>
 
-<section class="sec rv">
+<section class="sec rv" id="result">
 <div class="panel g-warm" style="padding: clamp(28px, 5vw, 64px); background: #5B29FE; color: #fff; display: flex; flex-direction: column; gap: 32px; border-radius: 36px; box-shadow: 0 30px 80px rgba(60,50,170,.24)">
 <span aria-hidden="true" class="orb bob" style="position: absolute; right: 5%; top: 10%; width: 64px; height: 64px; background-color: rgba(255,255,255,.2); animation-delay: 0s"></span>
 <span aria-hidden="true" class="orb bob" style="position: absolute; right: 16%; bottom: 10%; width: 30px; height: 30px; background-color: rgba(255,255,255,.22); animation-delay: -2.4s"></span>
@@ -162,7 +166,7 @@
 </div>
 </section>
 
-<section class="sec">
+<section class="sec" id="screens">
 <div class="sec-head rv"><div><span class="eyebrow">A look inside</span><h2 class="h2">Screens</h2></div></div>
 <div class="grid g2"><figure class="shot glass rv" style="grid-column: 1 / -1">
 <div class="shot-box g-warm"><div class="win" style="width: 100%; max-width: 720px">
@@ -172,6 +176,33 @@
 </div></div>
 <figcaption>The Excel tracker. A repeat enquiry is flagged as a possible duplicate, never deleted.</figcaption>
 </figure></div>
+</section>
+
+<section class="sec" id="faq">
+<div class="sec-head rv"><div><span class="eyebrow">Questions</span><h2 class="h2">Questions about this Python lead tracker</h2></div></div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">Does it work with the Excel tracker we already use?</h3>
+<p class="small" style="font-size: 15px">Yes. It writes everything into the Excel tracker the team already uses and refreshes the dashboard &mdash; there is no new app to learn.</p>
+</div>
+<div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">What does it read from each email?</h3>
+<p class="small" style="font-size: 15px">Who wrote, when, what they asked for and where they came from. It then tidies names and dates, spots possible duplicates and flags anything incomplete.</p>
+</div>
+<div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">What happens if the same lead emails twice?</h3>
+<p class="small" style="font-size: 15px">The repeat is flagged as a possible duplicate, never deleted. And if someone changed a status or added a note by hand, the automation leaves it alone and only adds what&rsquo;s new.</p>
+</div>
+<div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">How do I know it works?</h3>
+<p class="small" style="font-size: 15px">156 automated checks passed, each confirming one step works. The sample run filed 40 leads &mdash; 24 New, 11 Contacted, 5 Won. Results are from automated tests on sample data, not real client data.</p>
+</div>
+<div class="glass card tile" style="padding: 24px 26px; display: flex; flex-direction: column; gap: 6px">
+<h3 class="h3" style="font-size: 19px">Does anyone still have to type leads in by hand?</h3>
+<p class="small" style="font-size: 15px">No. 0 leads typed in by hand, and 3 manual steps removed &mdash; the tracker fills itself.</p>
+</div>
+</div>
+<p class="body" style="font-size: 17px; margin-top: 22px">Keep reading: <a href="loom-to-tasks.html">Loom to Tasks</a> &middot; <a href="python-automation-for-agencies.html">Python automation for agencies</a> &middot; <a href="workflow-automation.html">Workflow automation</a></p>
 </section>
 
 <section class="sec" id="gallery">
