@@ -196,6 +196,16 @@
     var userMuted = false;
     var srSoundBlocked = false;
     var srInView = false;
+    // LCP: the 56 MB showreel must not download on page load — it sits below
+    // the hero and used to saturate a mobile connection while the hero text
+    // was still waiting to paint. The src lives in data-src until the video
+    // is about to be seen (or a control is used); the poster shows until then.
+    var srLoaded = false;
+    var srLoad = function () {
+      if (srLoaded) return;
+      srLoaded = true;
+      if (sv.dataset.src) { sv.src = sv.dataset.src; sv.load(); }
+    };
     var srFmt = function (s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); };
     var srPaint = function () {
       if (srFill) srFill.style.width = (sv.duration ? (sv.currentTime / sv.duration) * 100 : 0) + '%';
@@ -207,6 +217,7 @@
     };
     var srTrySound = function () {
       if (userMuted || !srInView) return;
+      srLoad();
       sv.muted = false;
       var p = sv.play();
       if (p && p.then) {
@@ -214,18 +225,10 @@
       }
       srPaint();
     };
-    // Sound on by default: try playing with sound right now. If the browser
+    // Sound on by default: try playing with sound as soon as the video is
+    // in view (the observer fires at once if it already is). If the browser
     // rejects it (no user gesture yet), fall back to muted playback so the
     // video still plays, and flag it so the "Sound on" pill shows.
-    sv.muted = false;
-    var srFirst = sv.play();
-    if (srFirst && srFirst.then) {
-      srFirst.then(function () { srSoundBlocked = false; srPaint(); }, function () {
-        sv.muted = true; srSoundBlocked = true;
-        var q = sv.play(); if (q && q.catch) q.catch(function () {});
-        srPaint();
-      });
-    }
     if ('IntersectionObserver' in window) {
       var sio = new IntersectionObserver(function (entries) {
         entries.forEach(function (en) {
@@ -234,18 +237,22 @@
         });
       }, { threshold: 0.35 });
       sio.observe(sv);
+    } else {
+      srInView = true;
+      srTrySound();
     }
     document.addEventListener('pointerdown', srTrySound);
     document.addEventListener('keydown', srTrySound);
     if (srSound) srSound.addEventListener('click', function () { userMuted = false; srTrySound(); });
     if (srMute) srMute.addEventListener('click', function () {
+      srLoad();
       if (sv.muted) { userMuted = false; sv.muted = false; var p = sv.play(); if (p && p.catch) p.catch(function () {}); }
       else { userMuted = true; sv.muted = true; }
       srPaint();
     });
-    if (srPlay) srPlay.addEventListener('click', function () { if (sv.paused) { sv.play().catch(function () {}); } else { sv.pause(); } srPaint(); });
-    if (srProg) srProg.addEventListener('click', function (e) { var r = srProg.getBoundingClientRect(); var x = (e.clientX - r.left) / r.width; if (sv.duration) sv.currentTime = Math.max(0, Math.min(1, x)) * sv.duration; srPaint(); });
-    if (srFull) srFull.addEventListener('click', function () { var f = sv.parentElement; if (document.fullscreenElement) { document.exitFullscreen().catch(function () {}); } else if (f.requestFullscreen) { f.requestFullscreen().catch(function () {}); } });
+    if (srPlay) srPlay.addEventListener('click', function () { srLoad(); if (sv.paused) { sv.play().catch(function () {}); } else { sv.pause(); } srPaint(); });
+    if (srProg) srProg.addEventListener('click', function (e) { srLoad(); var r = srProg.getBoundingClientRect(); var x = (e.clientX - r.left) / r.width; if (sv.duration) sv.currentTime = Math.max(0, Math.min(1, x)) * sv.duration; srPaint(); });
+    if (srFull) srFull.addEventListener('click', function () { srLoad(); var f = sv.parentElement; if (document.fullscreenElement) { document.exitFullscreen().catch(function () {}); } else if (f.requestFullscreen) { f.requestFullscreen().catch(function () {}); } });
     // Controls are hover-only (CSS); on touch there is no hover, so a tap
     // on the frame reveals them for a few seconds.
     var srFrame = sv.parentElement, srTouchTimer = null;
