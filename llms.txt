@@ -1,0 +1,39 @@
+# Abrar Zamil — Python developer
+
+Abrar Zamil is a Python developer who builds Python automation, AI tools, data dashboards, and websites for small businesses and agencies.
+
+Contact: abrarzamil.dev@gmail.com
+
+## Pages
+
+- [Home](https://abrarshuvo.github.io/): Abrar Zamil, Python developer — automation, AI tools, dashboards, and websites.
+- [Projects](https://abrarshuvo.github.io/projects.html): Selected projects and case studies.
+- [Services](https://abrarshuvo.github.io/services.html): Python automation, AI integrations, data dashboards, and websites.
+- [About](https://abrarshuvo.github.io/about.html): About Abrar Zamil.
+- [Contact](https://abrarshuvo.github.io/contact.html): Get in touch about a project.
+- [Notes](https://blog-eight-blush-29.vercel.app/): Abrar's blog — notes on Python automation and AI workflows.
+
+## Services
+
+- [Workflow Automation](https://abrarshuvo.github.io/workflow-automation.html): Automating repetitive workflows with Python.
+- [Python Automation for Agencies](https://abrarshuvo.github.io/python-automation-for-agencies.html): Python automation for agency workflows.
+- [AI Integrations](https://abrarshuvo.github.io/ai-integrations.html): Adding AI to the tools a business already uses.
+- [Data Dashboards](https://abrarshuvo.github.io/data-dashboards.html): Dashboards that turn business data into a clear view.
+- [Websites](https://abrarshuvo.github.io/websites.html): Websites for small businesses and agencies.
+- [Meeting Recordings to Tasks](https://abrarshuvo.github.io/loom-to-tasks.html): Turning meeting recordings into task lists.
+
+## Projects
+
+- [Lead Tracker](https://abrarshuvo.github.io/lead-tracker.html): A lead-tracking tool.
+- [RxGuard](https://abrarshuvo.github.io/rxguard.html): Decoding handwritten prescriptions and lab reports to catch drug-lab contraindications.
+- [Glass Bento](https://abrarshuvo.github.io/glass-bento.html): A glass-style bento grid interface.
+- [Wavespace](https://abrarshuvo.github.io/wavespace.html): A Wavespace project case study.
+- [Personal AI Assistant](https://abrarshuvo.github.io/personal-ai-assistant.html): A personal AI assistant built with Python.
+- [AI CV Coach](https://abrarshuvo.github.io/ai-cv-coach.html): An AI CV coach that tailors a CV to a job description and checks ATS fit.
+- [Sourcing Website](https://abrarshuvo.github.io/sourcing-website.html): A sourcing website project.
+- [The Last Visitor](https://abrarshuvo.github.io/the-last-visitor.html): A dark horror game built on a 404 page.
+- [The Deleted City](https://abrarshuvo.github.io/the-deleted-city.html): A Deleted City project case study.
+
+## Writing
+
+- [How I Turned Meeting Recordings into Task Lists](https://abrarshuvo.github.io/how-i-turned-meeting-recordings-into-task-lists.html): How meeting recordings become task lists with Python.
